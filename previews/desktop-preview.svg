@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#536b8a"/><stop offset=".55" stop-color="#9aa6a4"/><stop offset="1" stop-color="#26353c"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#344b4a"/><stop offset="1" stop-color="#111714"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <path d="M0 610 Q240 470 500 610 T1000 570 T1600 600 V900 H0Z" fill="url(#hill)"/>
+  <path d="M0 720 Q260 590 520 720 T1050 700 T1600 720 V900 H0Z" fill="#0d110f" opacity=".75"/>
+  <rect y="0" width="1600" height="28" fill="#151812"/>
+  <text x="20" y="19" fill="#e8e6df" font-family="monospace" font-size="15">1  2  3</text>
+  <text x="1160" y="19" fill="#e8e6df" font-family="monospace" font-size="15">CPU 12%   RAM 612M / 1.5G   2026-12-30 18:42</text>
+  <rect x="246" y="160" width="1108" height="560" rx="16" fill="#000" opacity=".35" filter="url(#shadow)"/>
+  <rect x="240" y="150" width="1108" height="560" rx="16" fill="#151812" stroke="#6aa6d8" stroke-width="4"/>
+  <rect x="266" y="176" width="458" height="508" rx="9" fill="#20261e"/>
+  <path d="M340 530 L360 300 L430 220 L490 290 L540 206 L622 300 L650 530Z" fill="#6aa6d8" opacity=".92"/>
+  <path d="M394 290 L430 220 L458 278 L420 332Z M518 292 L540 206 L590 280 L548 333Z" fill="#a9c7ee"/>
+  <circle cx="458" cy="372" r="13" fill="#151812"/><circle cx="565" cy="372" r="13" fill="#151812"/>
+  <path d="M470 430 Q510 455 550 430" fill="none" stroke="#151812" stroke-width="8"/>
+  <text x="780" y="235" fill="#a7a59d" font-family="monospace" font-size="24">kuurta@cachy</text>
+  <text x="780" y="280" fill="#6aa6d8" font-family="monospace" font-size="24">◆  CachyOS x86_64</text>
+  <text x="780" y="318" fill="#e8e6df" font-family="monospace" font-size="24">★  Linux 6.x-cachyos</text>
+  <text x="780" y="356" fill="#e8e6df" font-family="monospace" font-size="24">○  612 MiB / 1.5 GiB</text>
+  <text x="780" y="394" fill="#e8e6df" font-family="monospace" font-size="24">›  fish + kitty</text>
+  <text x="780" y="432" fill="#e8e6df" font-family="monospace" font-size="24">▣  i3 4.24 (X11)</text>
+  <text x="780" y="470" fill="#e8e6df" font-family="monospace" font-size="24">★  JetBrains Mono</text>
+  <text x="780" y="508" fill="#e8e6df" font-family="monospace" font-size="24">◷  18:42</text>
+  <text x="780" y="546" fill="#e8e6df" font-family="monospace" font-size="24">□  2026-12-30</text>
+  <text x="780" y="620" fill="#a8c686" font-family="monospace" font-size="18">Super+Enter terminal   Super+Space apps</text>
+  <text x="800" y="846" fill="#e8e6df" font-family="sans-serif" font-size="20" opacity=".85">Illustrative preview of the configured i3 desktop</text>
+</svg>

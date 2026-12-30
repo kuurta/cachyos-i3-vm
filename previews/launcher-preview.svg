@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#536b8a"/><stop offset=".55" stop-color="#9aa6a4"/><stop offset="1" stop-color="#26353c"/></linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#344b4a"/><stop offset="1" stop-color="#111714"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <path d="M0 610 Q240 470 500 610 T1000 570 T1600 600 V900 H0Z" fill="url(#hill)"/>
+  <rect y="0" width="1600" height="28" fill="#151812"/>
+  <text x="20" y="19" fill="#e8e6df" font-family="monospace" font-size="15">1  2  3</text>
+  <text x="1160" y="19" fill="#e8e6df" font-family="monospace" font-size="15">CPU 12%   RAM 612M / 1.5G   18:42</text>
+  <rect x="390" y="132" width="820" height="640" rx="18" fill="#000" opacity=".4" filter="url(#shadow)"/>
+  <rect x="380" y="120" width="820" height="640" rx="18" fill="#151812" stroke="#6aa6d8" stroke-width="3"/>
+  <rect x="420" y="164" width="170" height="55" rx="9" fill="#aaa39c"/>
+  <text x="447" y="199" fill="#151812" font-family="monospace" font-size="21">▦  Apps</text>
+  <text x="626" y="199" fill="#a7a59d" font-family="monospace" font-size="23">Search...</text>
+  <rect x="420" y="252" width="740" height="62" rx="9" fill="#aaa39c"/>
+  <text x="448" y="292" fill="#151812" font-family="monospace" font-size="23">◉  Firefox</text>
+  <text x="448" y="366" fill="#e8e6df" font-family="monospace" font-size="23">▣  Files</text>
+  <text x="448" y="440" fill="#e8e6df" font-family="monospace" font-size="23">◈  Kitty</text>
+  <text x="448" y="514" fill="#e8e6df" font-family="monospace" font-size="23">◌  Fastfetch</text>
+  <text x="448" y="588" fill="#e8e6df" font-family="monospace" font-size="23">◈  Settings</text>
+  <text x="448" y="662" fill="#e8e6df" font-family="monospace" font-size="23">◇  CachyOS Hello</text>
+  <text x="500" y="844" fill="#e8e6df" font-family="sans-serif" font-size="20" opacity=".85">Illustrative preview of the configured Rofi launcher</text>
+</svg>
